@@ -1,0 +1,8 @@
+{
+  "name": "IT Talent Analyzer",
+  "description": "An AI-powered recruitment tool for IT companies. Analyze resumes automatically to extract summaries, skills, and cultural fit using Gemini AI.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
